@@ -20,6 +20,9 @@ parted --script --align optimal -- $SLVN_BLOCK \
   mkpart primary 1GiB 100% \
   print
 
+partprobe "$SLVN_BLOCK"
+udevadm settle --timeout=30
+
 lsblk
 
 # Create Filesystems.
