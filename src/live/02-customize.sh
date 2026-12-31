@@ -67,7 +67,8 @@ apt-get install -y \
     arch-install-scripts \
     parted \
     dosfstools \
-    python3
+    python3 \
+    efibootmgr
 
 apt-get autoremove -y --purge
 apt-get -q clean -y && rm -rf /var/lib/apt/lists/* && rm -f /var/cache/apt/*.bin
